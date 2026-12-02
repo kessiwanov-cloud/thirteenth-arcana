@@ -186,7 +186,7 @@
           "meaning_key": "challenge",
           "question": "Welche Verletzlichkeit könnte eine Rolle spielen?",
           "x": 1,
-          "y": 0
+          "y": 1
         },
         {
           "number": 3,
@@ -194,7 +194,7 @@
           "meaning_key": "warning",
           "question": "Welches Muster könnte übersehen werden?",
           "x": 2,
-          "y": 0
+          "y": 2
         },
         {
           "number": 4,
@@ -202,7 +202,7 @@
           "meaning_key": "growth",
           "question": "Was könnte Entwicklung ermöglichen?",
           "x": 3,
-          "y": 0
+          "y": 1
         },
         {
           "number": 5,
@@ -228,7 +228,7 @@
           "label": "Das öffentliche Gesicht",
           "meaning_key": "present",
           "question": "Wie zeigt sich der Charakter nach außen?",
-          "x": 0,
+          "x": 1,
           "y": 0
         },
         {
@@ -237,31 +237,31 @@
           "meaning_key": "meaning",
           "question": "Welches innere Thema könnte ihn prägen?",
           "x": 1,
-          "y": 0
+          "y": 1
         },
         {
           "number": 3,
           "label": "Die tiefste Angst",
           "meaning_key": "challenge",
           "question": "Welche Angst könnte ihn beschäftigen?",
-          "x": 2,
-          "y": 0
+          "x": 0,
+          "y": 1
         },
         {
           "number": 4,
           "label": "Die innere Stärke",
           "meaning_key": "growth",
           "question": "Welche Stärke könnte er entfalten?",
-          "x": 3,
-          "y": 0
+          "x": 2,
+          "y": 1
         },
         {
           "number": 5,
           "label": "Der Weg zur Selbstfindung",
           "meaning_key": "advice",
           "question": "Welcher Impuls könnte ihm helfen?",
-          "x": 4,
-          "y": 0
+          "x": 1,
+          "y": 2
         }
       ]
     },
@@ -323,7 +323,7 @@
           "meaning_key": "past",
           "question": "Was gehört zur bisherigen Geschichte?",
           "x": 0,
-          "y": 0
+          "y": 2
         },
         {
           "number": 2,
@@ -331,30 +331,30 @@
           "meaning_key": "challenge",
           "question": "Was könnte der Charakter loslassen?",
           "x": 1,
-          "y": 0
+          "y": 2
         },
         {
           "number": 3,
           "label": "Die gegenwärtige Wandlung",
           "meaning_key": "present",
           "question": "Was verändert sich gerade?",
-          "x": 2,
-          "y": 0
+          "x": 1,
+          "y": 1
         },
         {
           "number": 4,
           "label": "Das neue Selbst",
           "meaning_key": "growth",
           "question": "Welche Entwicklung könnte entstehen?",
-          "x": 3,
-          "y": 0
+          "x": 2,
+          "y": 1
         },
         {
           "number": 5,
           "label": "Der nächste Schritt",
           "meaning_key": "advice",
           "question": "Was könnte ein sinnvoller nächster Schritt sein?",
-          "x": 4,
+          "x": 2,
           "y": 0
         }
       ]
