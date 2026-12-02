@@ -15,3 +15,33 @@ body{background:radial-gradient(ellipse at top,#35203f,transparent 65%),#0b080d}
 #export-parts textarea{width:100%;min-height:130px;margin-bottom:8px}#export-parts button{margin-bottom:16px}
 @media(max-width:1050px){.slots[data-layout=thirteenth]{--cw:clamp(65px, 11vw, 125px);--step-x:calc(var(--cw) + 12px);}}
 @media(max-width:700px){.slots{--cw:clamp(62px, 24vw, 125px);--step-x:calc(var(--cw) + 8px);--step-y:calc(var(--cw)*1.5 + 112px)}.slots[data-layout=echoes],.slots[data-layout=thirteenth]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;height:auto}.slots[data-layout=echoes] .slot,.slots[data-layout=thirteenth] .slot{position:static;width:auto;height:auto;min-height:0}.slots[data-layout=thirteenth] .destiny{grid-column:2}.slot-label{font-size:.75rem}.slot small{font-size:.75rem}}
+
+/* XIII – kompakter Orakelkreis, unabhängig vom Raster der anderen Legungen */
+@media (min-width:701px){
+.slots[data-layout=thirteenth]{
+  --cw:clamp(78px, 11vw, 112px);
+  width:min(100%, 980px); height:790px; isolation:isolate;
+  background:radial-gradient(ellipse at center,#a67bd51a,transparent 65%);
+}
+.slots[data-layout=thirteenth]::before,.slots[data-layout=thirteenth]::after{
+  content:"";position:absolute;pointer-events:none;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;
+}
+.slots[data-layout=thirteenth]::before{width:78%;height:72%;border:1px solid #c7a66e66;box-shadow:0 0 24px #a46aff22,inset 0 0 24px #a46aff22;}
+.slots[data-layout=thirteenth]::after{width:66%;height:60%;border:1px dashed #b69adf55;}
+.slots[data-layout=thirteenth] .slot{
+  left:calc(50% + (var(--x) - 3)*15.6%);top:calc(50% + (var(--y) - 3)*14%);
+  transform:translate(-50%,-50%);width:var(--cw);height:calc(var(--cw)*1.5 + 65px);padding:4px;
+  background:#171020;
+}
+.slots[data-layout=thirteenth] .slot-label{height:30px;font-size:.73rem;line-height:1.05;flex:none;}
+.slots[data-layout=thirteenth] .slot small{font-size:.72rem;line-height:1.05;margin-top:3px;}
+.slots[data-layout=thirteenth] .slot.destiny{background:radial-gradient(ellipse,#39244d,#171020);border:2px solid var(--gold);box-shadow:0 0 24px #c7a66e55;}
+}
+@media (min-width:701px) and (max-width:950px){
+.slots[data-layout=thirteenth]{--cw:clamp(70px,10vw,90px);height:680px;}
+}
+@media(max-width:700px){
+.slots[data-layout=thirteenth] .slot{display:flex;min-height:0;}
+.slots[data-layout=thirteenth] .slot-label{min-height:42px;height:auto;}
+.slots[data-layout=thirteenth] .slot small{min-height:2.4em;}
+}
