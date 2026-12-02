@@ -1,0 +1,1106 @@
+{
+  "version": 1,
+  "language": "de",
+  "cards": [
+    {
+      "id": "the-fool",
+      "number": 0,
+      "roman": "0",
+      "name_de": "Der Narr",
+      "name_en": "The Fool",
+      "arcana": "major",
+      "image": "images/cards/00-the-fool.png",
+      "keywords": [
+        "Neubeginn",
+        "Freiheit",
+        "Abenteuer"
+      ],
+      "meaning": {
+        "upright": "Ein unbeschrittener Weg eröffnet Möglichkeiten.",
+        "reversed": "Unüberlegtes Handeln oder Angst vor dem ersten Schritt."
+      },
+      "past": {
+        "upright": "Ein früher Aufbruch prägt den Charakter.",
+        "reversed": "Eine verpasste Gelegenheit oder Leichtsinn wirkt nach."
+      },
+      "present": {
+        "upright": "Ein neuer Weg steht offen.",
+        "reversed": "Unsicherheit erschwert den Aufbruch."
+      },
+      "future": {
+        "upright": "Ein Abenteuer könnte beginnen.",
+        "reversed": "Ein überstürzter Schritt könnte Folgen haben."
+      },
+      "love": {
+        "upright": "Unbefangene Annäherung.",
+        "reversed": "Bindungsangst oder Unbeständigkeit."
+      },
+      "growth": {
+        "upright": "Mut zur Ungewissheit entwickeln.",
+        "reversed": "Verantwortung für Entscheidungen übernehmen."
+      },
+      "challenge": {
+        "upright": "Risiko und Freiheit abwägen.",
+        "reversed": "Nicht jede Gefahr ist ein Abenteuer."
+      },
+      "advice": {
+        "upright": "Wage einen bewussten ersten Schritt.",
+        "reversed": "Prüfe den Boden unter deinen Füßen."
+      },
+      "warning": {
+        "upright": "Verwechsle Mut nicht mit Sorglosigkeit.",
+        "reversed": "Lass Angst nicht jede Chance verhindern."
+      }
+    },
+    {
+      "id": "the-magician",
+      "number": 1,
+      "roman": "I",
+      "name_de": "Der Magier",
+      "name_en": "The Magician",
+      "arcana": "major",
+      "image": "images/cards/01-the-magician.png",
+      "keywords": [
+        "Wille",
+        "Fähigkeit",
+        "Gestaltung"
+      ],
+      "meaning": {
+        "upright": "Vorhandene Mittel ermöglichen Veränderung.",
+        "reversed": "Manipulation oder ungenutztes Potenzial."
+      },
+      "past": {
+        "upright": "Eigene Fähigkeiten eröffneten einen Weg.",
+        "reversed": "Täuschung oder Selbstzweifel wirkten nach."
+      },
+      "present": {
+        "upright": "Werkzeuge und Wissen stehen bereit.",
+        "reversed": "Absicht und Handlung passen nicht zusammen."
+      },
+      "future": {
+        "upright": "Eine Idee könnte Gestalt annehmen.",
+        "reversed": "Ein Plan könnte an fehlender Klarheit scheitern."
+      },
+      "love": {
+        "upright": "Bewusste Annäherung und Initiative.",
+        "reversed": "Manipulative Kommunikation oder falsche Versprechen."
+      },
+      "growth": {
+        "upright": "Eigene Fähigkeiten gezielt einsetzen.",
+        "reversed": "Aufrichtige Absichten entwickeln."
+      },
+      "challenge": {
+        "upright": "Macht verantwortungsvoll nutzen.",
+        "reversed": "Täuschung erkennen."
+      },
+      "advice": {
+        "upright": "Handle mit klarer Absicht.",
+        "reversed": "Prüfe deine Motive."
+      },
+      "warning": {
+        "upright": "Können ersetzt keine Verantwortung.",
+        "reversed": "Versprich nicht mehr als du halten kannst."
+      }
+    },
+    {
+      "id": "the-high-priestess",
+      "number": 2,
+      "roman": "II",
+      "name_de": "Die Hohepriesterin",
+      "name_en": "The High Priestess",
+      "arcana": "major",
+      "image": "images/cards/02-the-high-priestess.png",
+      "keywords": [
+        "Intuition",
+        "Geheimnis",
+        "Wissen"
+      ],
+      "meaning": {
+        "upright": "Verborgenes Wissen lädt zum Innehalten ein.",
+        "reversed": "Innere Signale werden verdrängt oder missverstanden."
+      },
+      "past": {
+        "upright": "Ein Geheimnis prägte den bisherigen Weg.",
+        "reversed": "Verschwiegenes belastet die Gegenwart."
+      },
+      "present": {
+        "upright": "Nicht alles ist bereits sichtbar.",
+        "reversed": "Misstrauen trübt die Wahrnehmung."
+      },
+      "future": {
+        "upright": "Eine verborgene Einsicht könnte entstehen.",
+        "reversed": "Ungeklärte Fragen könnten bleiben."
+      },
+      "love": {
+        "upright": "Stille Nähe und intuitives Verständnis.",
+        "reversed": "Unausgesprochene Gefühle oder Geheimnisse."
+      },
+      "growth": {
+        "upright": "Der eigenen Wahrnehmung Raum geben.",
+        "reversed": "Intuition von Vermutungen unterscheiden."
+      },
+      "challenge": {
+        "upright": "Ungewissheit aushalten.",
+        "reversed": "Schweigen und Verdrängung unterscheiden."
+      },
+      "advice": {
+        "upright": "Beobachte, bevor du handelst.",
+        "reversed": "Suche überprüfbare Hinweise."
+      },
+      "warning": {
+        "upright": "Nicht jedes Geheimnis gehört dir.",
+        "reversed": "Vermutungen sind keine Gewissheiten."
+      }
+    },
+    {
+      "id": "the-empress",
+      "number": 3,
+      "roman": "III",
+      "name_de": "Die Herrscherin",
+      "name_en": "The Empress",
+      "arcana": "major",
+      "image": "images/cards/03-the-empress.png",
+      "keywords": [
+        "Fürsorge",
+        "Wachstum",
+        "Fülle"
+      ],
+      "meaning": {
+        "upright": "Zuwendung schafft Raum für Entwicklung.",
+        "reversed": "Überfürsorge oder Selbstvernachlässigung hemmt Wachstum."
+      },
+      "past": {
+        "upright": "Geborgenheit förderte Entwicklung.",
+        "reversed": "Fehlende Fürsorge hinterließ Spuren."
+      },
+      "present": {
+        "upright": "Etwas Wertvolles kann wachsen.",
+        "reversed": "Eigene Bedürfnisse geraten ins Hintertreffen."
+      },
+      "future": {
+        "upright": "Eine Bindung oder Idee könnte gedeihen.",
+        "reversed": "Abhängigkeit könnte Wachstum hemmen."
+      },
+      "love": {
+        "upright": "Wärme und Zärtlichkeit.",
+        "reversed": "Einseitige Fürsorge oder Vereinnahmung."
+      },
+      "growth": {
+        "upright": "Kreativität und Selbstwert stärken.",
+        "reversed": "Gesunde Grenzen lernen."
+      },
+      "challenge": {
+        "upright": "Geben und Empfangen ausgleichen.",
+        "reversed": "Sich nicht selbst aufopfern."
+      },
+      "advice": {
+        "upright": "Pflege, was dir wichtig ist.",
+        "reversed": "Gib auch dir selbst Raum."
+      },
+      "warning": {
+        "upright": "Fürsorge darf nicht zur Kontrolle werden.",
+        "reversed": "Ignoriere eigene Bedürfnisse nicht."
+      }
+    },
+    {
+      "id": "the-emperor",
+      "number": 4,
+      "roman": "IV",
+      "name_de": "Der Kaiser",
+      "name_en": "The Emperor",
+      "arcana": "major",
+      "image": "images/cards/04-the-emperor.png",
+      "keywords": [
+        "Ordnung",
+        "Autorität",
+        "Verantwortung"
+      ],
+      "meaning": {
+        "upright": "Struktur und Führung schaffen Stabilität.",
+        "reversed": "Kontrollzwang oder fehlende Struktur belasten."
+      },
+      "past": {
+        "upright": "Eine Autorität prägte den Weg.",
+        "reversed": "Starre Regeln hinterließen Konflikte."
+      },
+      "present": {
+        "upright": "Verantwortung verlangt klare Entscheidungen.",
+        "reversed": "Machtkämpfe erschweren Entscheidungen."
+      },
+      "future": {
+        "upright": "Eine stabile Ordnung könnte entstehen.",
+        "reversed": "Übermäßige Kontrolle könnte Widerstand wecken."
+      },
+      "love": {
+        "upright": "Verlässlichkeit und Schutz.",
+        "reversed": "Dominanz oder emotionale Distanz."
+      },
+      "growth": {
+        "upright": "Verantwortungsvolle Führung entwickeln.",
+        "reversed": "Kontrolle abgeben lernen."
+      },
+      "challenge": {
+        "upright": "Macht und Vertrauen ausbalancieren.",
+        "reversed": "Starre Hierarchien hinterfragen."
+      },
+      "advice": {
+        "upright": "Setze klare, faire Grenzen.",
+        "reversed": "Höre auch andere Stimmen."
+      },
+      "warning": {
+        "upright": "Autorität ist kein Freibrief.",
+        "reversed": "Erzwinge keinen Gehorsam."
+      }
+    },
+    {
+      "id": "the-hierophant",
+      "number": 5,
+      "roman": "V",
+      "name_de": "Der Hierophant",
+      "name_en": "The Hierophant",
+      "arcana": "major",
+      "image": "images/cards/05-the-hierophant.png",
+      "keywords": [
+        "Tradition",
+        "Lehre",
+        "Werte"
+      ],
+      "meaning": {
+        "upright": "Gemeinsame Werte und Wissen geben Orientierung.",
+        "reversed": "Dogmen oder Konformitätsdruck begrenzen Freiheit."
+      },
+      "past": {
+        "upright": "Eine Lehre oder Gemeinschaft prägte Werte.",
+        "reversed": "Übernommene Regeln wirken belastend nach."
+      },
+      "present": {
+        "upright": "Rat und Tradition bieten Orientierung.",
+        "reversed": "Eigene Überzeugungen geraten in Konflikt mit Regeln."
+      },
+      "future": {
+        "upright": "Ein Mentor oder eine Gemeinschaft könnte helfen.",
+        "reversed": "Ein Bruch mit Tradition könnte nötig werden."
+      },
+      "love": {
+        "upright": "Gemeinsame Werte und Verbindlichkeit.",
+        "reversed": "Unvereinbare Erwartungen oder gesellschaftlicher Druck."
+      },
+      "growth": {
+        "upright": "Eigene Werte bewusst entwickeln.",
+        "reversed": "Übernommene Glaubenssätze prüfen."
+      },
+      "challenge": {
+        "upright": "Zugehörigkeit und Freiheit vereinen.",
+        "reversed": "Gruppendruck widerstehen."
+      },
+      "advice": {
+        "upright": "Suche erfahrenen Rat.",
+        "reversed": "Prüfe Regeln auf ihren Sinn."
+      },
+      "warning": {
+        "upright": "Tradition ist nicht automatisch Wahrheit.",
+        "reversed": "Verliere dich nicht in fremden Erwartungen."
+      }
+    },
+    {
+      "id": "the-lovers",
+      "number": 6,
+      "roman": "VI",
+      "name_de": "Die Liebenden",
+      "name_en": "The Lovers",
+      "arcana": "major",
+      "image": "images/cards/06-the-lovers.png",
+      "keywords": [
+        "Liebe",
+        "Wahl",
+        "Verbindung"
+      ],
+      "meaning": {
+        "upright": "Eine Entscheidung berührt persönliche Werte und Bindungen.",
+        "reversed": "Widersprüchliche Wünsche oder Disharmonie erschweren Nähe."
+      },
+      "past": {
+        "upright": "Eine Herzensentscheidung prägte den Weg.",
+        "reversed": "Ein ungelöster Beziehungskonflikt wirkt nach."
+      },
+      "present": {
+        "upright": "Eine wichtige Wahl verlangt Aufrichtigkeit.",
+        "reversed": "Werte oder Wünsche stehen im Konflikt."
+      },
+      "future": {
+        "upright": "Eine Verbindung könnte sich vertiefen.",
+        "reversed": "Ungeklärte Erwartungen könnten Distanz schaffen."
+      },
+      "love": {
+        "upright": "Gegenseitige Anziehung und bewusste Nähe.",
+        "reversed": "Missverständnisse oder ungleiche Bedürfnisse."
+      },
+      "growth": {
+        "upright": "Nach eigenen Werten entscheiden.",
+        "reversed": "Innere Widersprüche erkennen."
+      },
+      "challenge": {
+        "upright": "Nähe und Eigenständigkeit verbinden.",
+        "reversed": "Eine schwierige Wahl nicht verdrängen."
+      },
+      "advice": {
+        "upright": "Sprich offen über deine Wünsche.",
+        "reversed": "Kläre, was du wirklich willst."
+      },
+      "warning": {
+        "upright": "Anziehung allein schafft kein Vertrauen.",
+        "reversed": "Erzwinge keine Gegenseitigkeit."
+      }
+    },
+    {
+      "id": "the-chariot",
+      "number": 7,
+      "roman": "VII",
+      "name_de": "Der Wagen",
+      "name_en": "The Chariot",
+      "arcana": "major",
+      "image": "images/cards/07-the-chariot.png",
+      "keywords": [
+        "Entschlossenheit",
+        "Richtung",
+        "Wille"
+      ],
+      "meaning": {
+        "upright": "Gezielte Anstrengung ermöglicht Fortschritt.",
+        "reversed": "Richtungslosigkeit oder übermäßiger Druck bremst."
+      },
+      "past": {
+        "upright": "Entschlossenheit half Hindernisse überwinden.",
+        "reversed": "Ein Kontrollverlust wirkt nach."
+      },
+      "present": {
+        "upright": "Ein Ziel verlangt Konzentration.",
+        "reversed": "Widersprüchliche Impulse ziehen auseinander."
+      },
+      "future": {
+        "upright": "Ein Vorhaben könnte vorankommen.",
+        "reversed": "Ein unklarer Kurs könnte Rückschläge bringen."
+      },
+      "love": {
+        "upright": "Gemeinsame Ziele stärken Nähe.",
+        "reversed": "Konkurrenz oder unterschiedliche Richtungen."
+      },
+      "growth": {
+        "upright": "Selbstdisziplin entwickeln.",
+        "reversed": "Das eigene Tempo hinterfragen."
+      },
+      "challenge": {
+        "upright": "Gegensätzliche Kräfte koordinieren.",
+        "reversed": "Nicht jeden Konflikt gewinnen müssen."
+      },
+      "advice": {
+        "upright": "Wähle eine klare Richtung.",
+        "reversed": "Halte an und ordne deine Prioritäten."
+      },
+      "warning": {
+        "upright": "Überfahre keine Verbündeten.",
+        "reversed": "Verwechsle Stillstand nicht mit Versagen."
+      }
+    },
+    {
+      "id": "strength",
+      "number": 8,
+      "roman": "VIII",
+      "name_de": "Die Kraft",
+      "name_en": "Strength",
+      "arcana": "major",
+      "image": "images/cards/08-strength.png",
+      "keywords": [
+        "Mut",
+        "Geduld",
+        "Mitgefühl"
+      ],
+      "meaning": {
+        "upright": "Innere Stärke zeigt sich in sanfter Selbstbeherrschung.",
+        "reversed": "Selbstzweifel oder unterdrückte Impulse schwächen."
+      },
+      "past": {
+        "upright": "Geduld half eine Prüfung bestehen.",
+        "reversed": "Überforderung hinterließ Unsicherheit."
+      },
+      "present": {
+        "upright": "Mitgefühl kann einen Konflikt entschärfen.",
+        "reversed": "Innere Anspannung verlangt Aufmerksamkeit."
+      },
+      "future": {
+        "upright": "Vertrauen könnte wachsen.",
+        "reversed": "Unterdrückte Gefühle könnten aufbrechen."
+      },
+      "love": {
+        "upright": "Sanfte Nähe und gegenseitiges Vertrauen.",
+        "reversed": "Unsicherheit oder emotionale Überforderung."
+      },
+      "growth": {
+        "upright": "Verletzlichkeit als Stärke erkennen.",
+        "reversed": "Eigene Grenzen akzeptieren."
+      },
+      "challenge": {
+        "upright": "Instinkte und Vernunft vereinen.",
+        "reversed": "Nicht alles allein tragen."
+      },
+      "advice": {
+        "upright": "Handle geduldig und mitfühlend.",
+        "reversed": "Erlaube dir Unterstützung."
+      },
+      "warning": {
+        "upright": "Stärke bedeutet nicht Härte.",
+        "reversed": "Verdränge deine Gefühle nicht."
+      }
+    },
+    {
+      "id": "the-hermit",
+      "number": 9,
+      "roman": "IX",
+      "name_de": "Der Eremit",
+      "name_en": "The Hermit",
+      "arcana": "major",
+      "image": "images/cards/09-the-hermit.png",
+      "keywords": [
+        "Rückzug",
+        "Weisheit",
+        "Suche"
+      ],
+      "meaning": {
+        "upright": "Stille und Selbstreflexion ermöglichen Erkenntnis.",
+        "reversed": "Isolation oder Vermeidung verhindern Austausch."
+      },
+      "past": {
+        "upright": "Eine Zeit des Rückzugs brachte Einsicht.",
+        "reversed": "Einsamkeit wirkt nach."
+      },
+      "present": {
+        "upright": "Abstand kann Klarheit schaffen.",
+        "reversed": "Rückzug droht zur Abschottung zu werden."
+      },
+      "future": {
+        "upright": "Eine persönliche Erkenntnis könnte reifen.",
+        "reversed": "Isolation könnte Möglichkeiten begrenzen."
+      },
+      "love": {
+        "upright": "Raum für Selbstfindung innerhalb einer Bindung.",
+        "reversed": "Emotionale Unerreichbarkeit."
+      },
+      "growth": {
+        "upright": "Eine eigene innere Orientierung finden.",
+        "reversed": "Wieder Verbindung zulassen."
+      },
+      "challenge": {
+        "upright": "Alleinsein und Zugehörigkeit ausgleichen.",
+        "reversed": "Vermeidung erkennen."
+      },
+      "advice": {
+        "upright": "Nimm dir bewusst Zeit.",
+        "reversed": "Suche einen vertrauten Gesprächspartner."
+      },
+      "warning": {
+        "upright": "Weisheit braucht nicht völlige Einsamkeit.",
+        "reversed": "Verschließe dich nicht dauerhaft."
+      }
+    },
+    {
+      "id": "wheel-of-fortune",
+      "number": 10,
+      "roman": "X",
+      "name_de": "Das Rad des Schicksals",
+      "name_en": "Wheel of Fortune",
+      "arcana": "major",
+      "image": "images/cards/10-wheel-of-fortune.png",
+      "keywords": [
+        "Wandel",
+        "Zyklen",
+        "Chancen"
+      ],
+      "meaning": {
+        "upright": "Veränderliche Umstände eröffnen neue Möglichkeiten.",
+        "reversed": "Widerstand gegen Wandel oder wiederkehrende Muster belasten."
+      },
+      "past": {
+        "upright": "Ein Wendepunkt veränderte den Weg.",
+        "reversed": "Ein altes Muster wiederholt sich möglicherweise."
+      },
+      "present": {
+        "upright": "Die Umstände befinden sich im Wandel.",
+        "reversed": "Nicht alles lässt sich kontrollieren."
+      },
+      "future": {
+        "upright": "Eine unerwartete Chance könnte entstehen.",
+        "reversed": "Ein Rückschlag könnte Anpassung verlangen."
+      },
+      "love": {
+        "upright": "Eine Beziehung erreicht eine neue Phase.",
+        "reversed": "Wiederkehrende Konflikte oder ungünstiges Timing."
+      },
+      "growth": {
+        "upright": "Flexibilität entwickeln.",
+        "reversed": "Wiederholungen bewusst durchbrechen."
+      },
+      "challenge": {
+        "upright": "Unvorhersehbares akzeptieren.",
+        "reversed": "Nicht auf Glück allein vertrauen."
+      },
+      "advice": {
+        "upright": "Nutze passende Gelegenheiten.",
+        "reversed": "Prüfe wiederkehrende Muster."
+      },
+      "warning": {
+        "upright": "Erfolg ist nicht garantiert.",
+        "reversed": "Gib deine Handlungsfreiheit nicht an das Schicksal ab."
+      }
+    },
+    {
+      "id": "justice",
+      "number": 11,
+      "roman": "XI",
+      "name_de": "Die Gerechtigkeit",
+      "name_en": "Justice",
+      "arcana": "major",
+      "image": "images/cards/11-justice.png",
+      "keywords": [
+        "Wahrheit",
+        "Ausgleich",
+        "Verantwortung"
+      ],
+      "meaning": {
+        "upright": "Faire Entscheidungen verlangen Ehrlichkeit und Abwägung.",
+        "reversed": "Ungerechtigkeit oder fehlende Verantwortungsübernahme belasten."
+      },
+      "past": {
+        "upright": "Eine Entscheidung hatte nachhaltige Folgen.",
+        "reversed": "Ein ungeklärtes Unrecht wirkt nach."
+      },
+      "present": {
+        "upright": "Fakten und Konsequenzen müssen abgewogen werden.",
+        "reversed": "Vorurteile oder unvollständige Informationen stören."
+      },
+      "future": {
+        "upright": "Eine faire Klärung könnte gelingen.",
+        "reversed": "Ein Konflikt könnte ungelöst bleiben."
+      },
+      "love": {
+        "upright": "Gegenseitige Fairness und Ehrlichkeit.",
+        "reversed": "Ungleichgewicht oder Schuldzuweisungen."
+      },
+      "growth": {
+        "upright": "Verantwortung für eigenes Handeln übernehmen.",
+        "reversed": "Eigene blinde Flecken erkennen."
+      },
+      "challenge": {
+        "upright": "Gerechtigkeit und Mitgefühl verbinden.",
+        "reversed": "Vorschnelle Urteile vermeiden."
+      },
+      "advice": {
+        "upright": "Prüfe beide Seiten.",
+        "reversed": "Korrigiere erkannte Fehler."
+      },
+      "warning": {
+        "upright": "Recht haben bedeutet nicht immer fair handeln.",
+        "reversed": "Verurteile niemanden ohne Grundlage."
+      }
+    },
+    {
+      "id": "the-hanged-man",
+      "number": 12,
+      "roman": "XII",
+      "name_de": "Der Gehängte",
+      "name_en": "The Hanged Man",
+      "arcana": "major",
+      "image": "images/cards/12-the-hanged-man.png",
+      "keywords": [
+        "Perspektivwechsel",
+        "Pause",
+        "Hingabe"
+      ],
+      "meaning": {
+        "upright": "Ein bewusstes Innehalten eröffnet neue Sichtweisen.",
+        "reversed": "Festhalten oder sinnlose Selbstaufopferung hemmt Entwicklung."
+      },
+      "past": {
+        "upright": "Ein Verzicht veränderte die Sichtweise.",
+        "reversed": "Eine lange Wartezeit wirkt nach."
+      },
+      "present": {
+        "upright": "Ein Perspektivwechsel könnte helfen.",
+        "reversed": "Stillstand wird zunehmend belastend."
+      },
+      "future": {
+        "upright": "Eine neue Sicht könnte Lösungen eröffnen.",
+        "reversed": "Verzögerungen könnten anhalten."
+      },
+      "love": {
+        "upright": "Geduld und Verständnis für andere Perspektiven.",
+        "reversed": "Einseitige Opfer oder festgefahrene Erwartungen."
+      },
+      "growth": {
+        "upright": "Loslassen und anders denken lernen.",
+        "reversed": "Eigene Handlungsfähigkeit zurückgewinnen."
+      },
+      "challenge": {
+        "upright": "Ungewissheit ertragen.",
+        "reversed": "Unnötige Opfer erkennen."
+      },
+      "advice": {
+        "upright": "Betrachte die Lage aus einem anderen Blickwinkel.",
+        "reversed": "Prüfe, was du ändern kannst."
+      },
+      "warning": {
+        "upright": "Nicht jedes Opfer ist sinnvoll.",
+        "reversed": "Warte nicht endlos auf Veränderung."
+      }
+    },
+    {
+      "id": "death",
+      "number": 13,
+      "roman": "XIII",
+      "name_de": "Der Tod",
+      "name_en": "Death",
+      "arcana": "major",
+      "image": "images/cards/13-death.png",
+      "keywords": [
+        "Ende",
+        "Wandel",
+        "Loslassen"
+      ],
+      "meaning": {
+        "upright": "Ein Abschluss schafft Raum für einen neuen Abschnitt.",
+        "reversed": "Angst vor Veränderung hält Vergangenes fest."
+      },
+      "past": {
+        "upright": "Ein Abschied veränderte den Charakter.",
+        "reversed": "Ein nicht verarbeiteter Abschluss wirkt nach."
+      },
+      "present": {
+        "upright": "Eine alte Phase nähert sich ihrem Ende.",
+        "reversed": "Festhalten erschwert den Übergang."
+      },
+      "future": {
+        "upright": "Ein Neuanfang könnte möglich werden.",
+        "reversed": "Ein überfälliger Wandel könnte sich verzögern."
+      },
+      "love": {
+        "upright": "Eine Bindung kann sich grundlegend verändern.",
+        "reversed": "Angst vor Verlust oder Festhalten an alten Mustern."
+      },
+      "growth": {
+        "upright": "Veränderung als Teil des Lebens annehmen.",
+        "reversed": "Abschiede bewusst verarbeiten."
+      },
+      "challenge": {
+        "upright": "Vertrautes loslassen.",
+        "reversed": "Wandel nicht erzwingen."
+      },
+      "advice": {
+        "upright": "Verabschiede, was nicht mehr trägt.",
+        "reversed": "Gib dir Zeit für den Übergang."
+      },
+      "warning": {
+        "upright": "Ein Ende ist nicht automatisch ein Verlust.",
+        "reversed": "Verwechsle die Karte nicht mit einer Vorhersage des körperlichen Todes."
+      }
+    },
+    {
+      "id": "temperance",
+      "number": 14,
+      "roman": "XIV",
+      "name_de": "Die Mäßigkeit",
+      "name_en": "Temperance",
+      "arcana": "major",
+      "image": "images/cards/14-temperance.png",
+      "keywords": [
+        "Balance",
+        "Geduld",
+        "Harmonie"
+      ],
+      "meaning": {
+        "upright": "Unterschiedliche Kräfte lassen sich behutsam verbinden.",
+        "reversed": "Extreme oder Ungeduld stören das Gleichgewicht."
+      },
+      "past": {
+        "upright": "Ein Kompromiss schuf Stabilität.",
+        "reversed": "Ein früheres Ungleichgewicht wirkt nach."
+      },
+      "present": {
+        "upright": "Ausgleich und Geduld sind gefragt.",
+        "reversed": "Übermaß erschwert klare Entscheidungen."
+      },
+      "future": {
+        "upright": "Eine harmonische Lösung könnte wachsen.",
+        "reversed": "Anhaltende Extreme könnten belasten."
+      },
+      "love": {
+        "upright": "Gegenseitige Anpassung und Verständnis.",
+        "reversed": "Unterschiedliche Bedürfnisse geraten aus dem Gleichgewicht."
+      },
+      "growth": {
+        "upright": "Ein gesundes Maß finden.",
+        "reversed": "Eigene Extreme erkennen."
+      },
+      "challenge": {
+        "upright": "Gegensätze miteinander verbinden.",
+        "reversed": "Ungeduld überwinden."
+      },
+      "advice": {
+        "upright": "Suche einen tragfähigen Mittelweg.",
+        "reversed": "Ordne deine Bedürfnisse neu."
+      },
+      "warning": {
+        "upright": "Kompromiss bedeutet nicht Selbstaufgabe.",
+        "reversed": "Vermeide erzwungene Harmonie."
+      }
+    },
+    {
+      "id": "the-devil",
+      "number": 15,
+      "roman": "XV",
+      "name_de": "Der Teufel",
+      "name_en": "The Devil",
+      "arcana": "major",
+      "image": "images/cards/15-the-devil.png",
+      "keywords": [
+        "Verlangen",
+        "Bindung",
+        "Schatten"
+      ],
+      "meaning": {
+        "upright": "Verlockungen und Abhängigkeiten verlangen bewusste Auseinandersetzung.",
+        "reversed": "Befreiung aus belastenden Mustern oder deren Verleugnung."
+      },
+      "past": {
+        "upright": "Eine starke Bindung beeinflusste Entscheidungen.",
+        "reversed": "Ein alter Zwang verliert möglicherweise an Einfluss."
+      },
+      "present": {
+        "upright": "Ein Verlangen kann die Freiheit einschränken.",
+        "reversed": "Ein belastendes Muster wird erkennbar."
+      },
+      "future": {
+        "upright": "Eine Versuchung könnte eine Entscheidung erschweren.",
+        "reversed": "Eine Befreiung könnte gelingen."
+      },
+      "love": {
+        "upright": "Intensive Anziehung und mögliche Abhängigkeit.",
+        "reversed": "Loslösung von Kontrolle oder Angst vor Freiheit."
+      },
+      "growth": {
+        "upright": "Eigene Schatten und Wünsche verstehen.",
+        "reversed": "Selbstbestimmung zurückgewinnen."
+      },
+      "challenge": {
+        "upright": "Verlangen und Grenzen vereinbaren.",
+        "reversed": "Verdeckte Zwänge erkennen."
+      },
+      "advice": {
+        "upright": "Prüfe, was dich bindet.",
+        "reversed": "Suche einen selbstbestimmten Ausweg."
+      },
+      "warning": {
+        "upright": "Leidenschaft rechtfertigt keine Kontrolle.",
+        "reversed": "Verwechsle Befreiung nicht mit Verdrängung."
+      }
+    },
+    {
+      "id": "the-tower",
+      "number": 16,
+      "roman": "XVI",
+      "name_de": "Der Turm",
+      "name_en": "The Tower",
+      "arcana": "major",
+      "image": "images/cards/16-the-tower.png",
+      "keywords": [
+        "Umbruch",
+        "Enthüllung",
+        "Erschütterung"
+      ],
+      "meaning": {
+        "upright": "Eine instabile Ordnung wird durch Erkenntnis oder Veränderung erschüttert.",
+        "reversed": "Angst vor Umbruch oder ein innerer, verzögerter Wandel."
+      },
+      "past": {
+        "upright": "Ein Umbruch erschütterte frühere Sicherheiten.",
+        "reversed": "Ein verdrängter Konflikt wirkt nach."
+      },
+      "present": {
+        "upright": "Eine bisherige Gewissheit wird infrage gestellt.",
+        "reversed": "Eine notwendige Veränderung wird vermieden."
+      },
+      "future": {
+        "upright": "Eine Enthüllung könnte neue Wege eröffnen.",
+        "reversed": "Ein ungelöster Konflikt könnte weiter belasten."
+      },
+      "love": {
+        "upright": "Eine Wahrheit kann eine Bindung verändern.",
+        "reversed": "Angst vor Konfrontation oder Verlust."
+      },
+      "growth": {
+        "upright": "Auf tragfähigen Grundlagen neu aufbauen.",
+        "reversed": "Verdrängte Konflikte bearbeiten."
+      },
+      "challenge": {
+        "upright": "Mit plötzlicher Veränderung umgehen.",
+        "reversed": "Instabile Sicherheiten erkennen."
+      },
+      "advice": {
+        "upright": "Bleibe offen für unbequeme Wahrheiten.",
+        "reversed": "Bereite Veränderungen behutsam vor."
+      },
+      "warning": {
+        "upright": "Zerstörung ist kein Selbstzweck.",
+        "reversed": "Ignoriere erkennbare Risse nicht."
+      }
+    },
+    {
+      "id": "the-star",
+      "number": 17,
+      "roman": "XVII",
+      "name_de": "Der Stern",
+      "name_en": "The Star",
+      "arcana": "major",
+      "image": "images/cards/17-the-star.png",
+      "keywords": [
+        "Hoffnung",
+        "Vertrauen",
+        "Erneuerung"
+      ],
+      "meaning": {
+        "upright": "Nach schwierigen Zeiten wird neue Zuversicht möglich.",
+        "reversed": "Entmutigung oder verlorenes Vertrauen erschwert Erneuerung."
+      },
+      "past": {
+        "upright": "Hoffnung half eine schwere Zeit überstehen.",
+        "reversed": "Enttäuschung wirkt nach."
+      },
+      "present": {
+        "upright": "Ein Lichtblick bietet Orientierung.",
+        "reversed": "Zuversicht fällt schwer."
+      },
+      "future": {
+        "upright": "Neue Hoffnung könnte wachsen.",
+        "reversed": "Erwartungen könnten eine Korrektur brauchen."
+      },
+      "love": {
+        "upright": "Vertrauen und ehrliche Verbundenheit.",
+        "reversed": "Unsicherheit oder enttäuschte Hoffnungen."
+      },
+      "growth": {
+        "upright": "Zuversicht und Authentizität entwickeln.",
+        "reversed": "Kleine Fortschritte wahrnehmen."
+      },
+      "challenge": {
+        "upright": "Hoffnung trotz Unsicherheit bewahren.",
+        "reversed": "Idealisierung vermeiden."
+      },
+      "advice": {
+        "upright": "Orientiere dich an einem erreichbaren Lichtblick.",
+        "reversed": "Erlaube dir kleine Schritte."
+      },
+      "warning": {
+        "upright": "Hoffnung ersetzt kein Handeln.",
+        "reversed": "Miss deinen Wert nicht an Rückschlägen."
+      }
+    },
+    {
+      "id": "the-moon",
+      "number": 18,
+      "roman": "XVIII",
+      "name_de": "Der Mond",
+      "name_en": "The Moon",
+      "arcana": "major",
+      "image": "images/cards/18-the-moon.png",
+      "keywords": [
+        "Illusion",
+        "Intuition",
+        "Angst"
+      ],
+      "meaning": {
+        "upright": "Unklarheit und unbewusste Gefühle prägen die Wahrnehmung.",
+        "reversed": "Täuschungen können sich lösen oder Ängste bleiben verdrängt."
+      },
+      "past": {
+        "upright": "Ungewissheit prägte frühere Entscheidungen.",
+        "reversed": "Ein altes Missverständnis könnte nachwirken."
+      },
+      "present": {
+        "upright": "Nicht alle Informationen sind verlässlich.",
+        "reversed": "Erste Klarheit entsteht oder Zweifel werden verdrängt."
+      },
+      "future": {
+        "upright": "Verborgene Gefühle könnten sichtbar werden.",
+        "reversed": "Eine Illusion könnte sich auflösen."
+      },
+      "love": {
+        "upright": "Tiefe Gefühle und unausgesprochene Unsicherheit.",
+        "reversed": "Missverständnisse könnten geklärt werden."
+      },
+      "growth": {
+        "upright": "Eigene Ängste und Intuition verstehen.",
+        "reversed": "Fakten von Befürchtungen unterscheiden."
+      },
+      "challenge": {
+        "upright": "Unklarheit aushalten.",
+        "reversed": "Sich nicht von Angst leiten lassen."
+      },
+      "advice": {
+        "upright": "Beobachte und prüfe deine Eindrücke.",
+        "reversed": "Sprich Unsicherheiten offen an."
+      },
+      "warning": {
+        "upright": "Nicht jede Ahnung ist eine Wahrheit.",
+        "reversed": "Verdränge keine berechtigten Zweifel."
+      }
+    },
+    {
+      "id": "the-sun",
+      "number": 19,
+      "roman": "XIX",
+      "name_de": "Die Sonne",
+      "name_en": "The Sun",
+      "arcana": "major",
+      "image": "images/cards/19-the-sun.png",
+      "keywords": [
+        "Freude",
+        "Klarheit",
+        "Lebenskraft"
+      ],
+      "meaning": {
+        "upright": "Offenheit und Zuversicht ermöglichen Entfaltung.",
+        "reversed": "Getrübte Freude oder unrealistische Erwartungen belasten."
+      },
+      "past": {
+        "upright": "Ein glücklicher Abschnitt gab Kraft.",
+        "reversed": "Enttäuschte Erwartungen wirken nach."
+      },
+      "present": {
+        "upright": "Klarheit und Freude können Raum gewinnen.",
+        "reversed": "Sorgen überschatten vorhandene Lichtblicke."
+      },
+      "future": {
+        "upright": "Ein Erfolg oder eine erfreuliche Entwicklung ist denkbar.",
+        "reversed": "Freude könnte sich verzögern."
+      },
+      "love": {
+        "upright": "Wärme, Offenheit und gemeinsame Freude.",
+        "reversed": "Unterschiedliche Erwartungen trüben Nähe."
+      },
+      "growth": {
+        "upright": "Eigene Stärken und Freude anerkennen.",
+        "reversed": "Sich von Erfolgsdruck lösen."
+      },
+      "challenge": {
+        "upright": "Freude ohne Verdrängung zulassen.",
+        "reversed": "Erwartungen realistisch halten."
+      },
+      "advice": {
+        "upright": "Genieße, was dir Kraft gibt.",
+        "reversed": "Suche kleine echte Lichtblicke."
+      },
+      "warning": {
+        "upright": "Optimismus darf Risiken nicht verdecken.",
+        "reversed": "Erzwinge keine gute Stimmung."
+      }
+    },
+    {
+      "id": "judgement",
+      "number": 20,
+      "roman": "XX",
+      "name_de": "Das Gericht",
+      "name_en": "Judgement",
+      "arcana": "major",
+      "image": "images/cards/20-judgement.png",
+      "keywords": [
+        "Erwachen",
+        "Erkenntnis",
+        "Vergebung"
+      ],
+      "meaning": {
+        "upright": "Eine bewusste Auseinandersetzung mit der Vergangenheit ermöglicht Erneuerung.",
+        "reversed": "Selbstverurteilung oder Vermeidung hemmt Erkenntnis."
+      },
+      "past": {
+        "upright": "Eine Einsicht veränderte den bisherigen Weg.",
+        "reversed": "Ungeklärte Schuldgefühle wirken nach."
+      },
+      "present": {
+        "upright": "Eine Neubewertung früherer Entscheidungen ist möglich.",
+        "reversed": "Angst vor Konsequenzen erschwert Klarheit."
+      },
+      "future": {
+        "upright": "Ein neuer Lebensabschnitt könnte beginnen.",
+        "reversed": "Eine Entscheidung könnte aufgeschoben werden."
+      },
+      "love": {
+        "upright": "Ehrliche Aufarbeitung und mögliche Versöhnung.",
+        "reversed": "Alte Vorwürfe oder fehlende Bereitschaft zur Klärung."
+      },
+      "growth": {
+        "upright": "Verantwortung und Selbstvergebung entwickeln.",
+        "reversed": "Übermäßige Selbstkritik hinterfragen."
+      },
+      "challenge": {
+        "upright": "Der Vergangenheit begegnen.",
+        "reversed": "Vergebung nicht erzwingen."
+      },
+      "advice": {
+        "upright": "Höre auf deine eigenen Werte.",
+        "reversed": "Prüfe alte Urteile neu."
+      },
+      "warning": {
+        "upright": "Erkenntnis verlangt nicht sofortige Versöhnung.",
+        "reversed": "Vermeide endlose Selbstbestrafung."
+      }
+    },
+    {
+      "id": "the-world",
+      "number": 21,
+      "roman": "XXI",
+      "name_de": "Die Welt",
+      "name_en": "The World",
+      "arcana": "major",
+      "image": "images/cards/21-the-world.png",
+      "keywords": [
+        "Vollendung",
+        "Ganzheit",
+        "Verbindung"
+      ],
+      "meaning": {
+        "upright": "Ein Abschnitt findet seinen Abschluss und fügt Erfahrungen zusammen.",
+        "reversed": "Unvollendete Aufgaben oder fehlender Abschluss halten zurück."
+      },
+      "past": {
+        "upright": "Ein erreichter Meilenstein prägt den Charakter.",
+        "reversed": "Ein offenes Kapitel wirkt nach."
+      },
+      "present": {
+        "upright": "Erfahrungen können zu einem Ganzen werden.",
+        "reversed": "Etwas Wesentliches fehlt noch zum Abschluss."
+      },
+      "future": {
+        "upright": "Ein Zyklus könnte sich vollenden.",
+        "reversed": "Ein Abschluss könnte weitere Arbeit verlangen."
+      },
+      "love": {
+        "upright": "Tiefe Verbundenheit und gemeinsames Wachstum.",
+        "reversed": "Ungeklärte gemeinsame Ziele."
+      },
+      "growth": {
+        "upright": "Erfahrungen integrieren und weitergehen.",
+        "reversed": "Offene Kapitel bewusst abschließen."
+      },
+      "challenge": {
+        "upright": "Erreichtes würdigen und Neues zulassen.",
+        "reversed": "Perfektionismus loslassen."
+      },
+      "advice": {
+        "upright": "Feiere deinen Fortschritt.",
+        "reversed": "Kläre, was noch offen ist."
+      },
+      "warning": {
+        "upright": "Vollendung bedeutet nicht Stillstand.",
+        "reversed": "Warte nicht auf absolute Perfektion."
+      }
+    }
+  ]
+}

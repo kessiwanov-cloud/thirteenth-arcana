@@ -1,0 +1,104 @@
+{
+  "cards": {
+    "the-fool": {
+      "upright": "Jeder Weg beginnt dort, wo du den sicheren Boden verlässt.",
+      "reversed": "Ist es Freiheit, die dich ruft, oder fliehst du vor Verantwortung?"
+    },
+    "the-magician": {
+      "upright": "Die Werkzeuge liegen bereits in deinen Händen. Was wirst du daraus machen?",
+      "reversed": "Nicht jede geschickte Hand dient einer ehrlichen Absicht."
+    },
+    "the-high-priestess": {
+      "upright": "Manche Antworten findest du erst, wenn du dem Schweigen lauschst.",
+      "reversed": "Hör genau hin: Nicht jede innere Stimme spricht die Wahrheit."
+    },
+    "the-empress": {
+      "upright": "Was du mit Zuwendung nährst, darf wachsen.",
+      "reversed": "Vergiss dich selbst nicht, während du andere umsorgst."
+    },
+    "the-emperor": {
+      "upright": "Ein festes Fundament kann Schutz bieten.",
+      "reversed": "Eine Mauer, die dich schützt, kann auch dein Gefängnis werden."
+    },
+    "the-hierophant": {
+      "upright": "Altes Wissen kann eine Laterne auf deinem Weg sein.",
+      "reversed": "Nicht jede überlieferte Regel verdient deinen Gehorsam."
+    },
+    "the-lovers": {
+      "upright": "Das Herz stellt Fragen, die der Verstand nicht allein beantworten kann.",
+      "reversed": "Zwei Wünsche können einander widersprechen, selbst wenn beide ehrlich sind."
+    },
+    "the-chariot": {
+      "upright": "Halte die Zügel bewusst in deinen Händen.",
+      "reversed": "Wer ohne Richtung voranstürmt, verliert leicht seinen Weg."
+    },
+    "strength": {
+      "upright": "Wahre Stärke muss ihre Stimme nicht erheben.",
+      "reversed": "Du musst nicht jeden inneren Kampf mit Gewalt gewinnen."
+    },
+    "the-hermit": {
+      "upright": "In der Stille erkennst du vielleicht, was der Lärm verborgen hat.",
+      "reversed": "Einsamkeit ist nicht immer dasselbe wie Frieden."
+    },
+    "wheel-of-fortune": {
+      "upright": "Das Rad dreht sich, auch wenn du stillstehst.",
+      "reversed": "Welche alte Geschichte wiederholt sich, weil du sie nicht loslässt?"
+    },
+    "justice": {
+      "upright": "Jede Entscheidung hinterlässt ein Gewicht auf der Waage.",
+      "reversed": "Wäge auch ab, was du lieber nicht sehen möchtest."
+    },
+    "the-hanged-man": {
+      "upright": "Betrachte die Welt einmal aus einem anderen Winkel.",
+      "reversed": "Nicht jedes Opfer bringt dich deinem Ziel näher."
+    },
+    "death": {
+      "upright": "Fürchte nicht jedes Ende. Manchmal schafft es erst Platz für Leben.",
+      "reversed": "Was hältst du fest, obwohl seine Zeit vergangen ist?"
+    },
+    "temperance": {
+      "upright": "Auch gegensätzliche Kräfte können miteinander harmonieren.",
+      "reversed": "Ungeduld kann zerstören, was behutsam wachsen müsste."
+    },
+    "the-devil": {
+      "upright": "Betrachte deine Ketten. Welche davon trägst du freiwillig?",
+      "reversed": "Vielleicht lockert sich eine Fessel. Vielleicht willst du sie noch nicht erkennen."
+    },
+    "the-tower": {
+      "upright": "Was auf brüchigem Grund steht, kann nicht ewig bestehen.",
+      "reversed": "Mancher Turm fällt zuerst in deinem Inneren."
+    },
+    "the-star": {
+      "upright": "Selbst nach der längsten Nacht bleibt ein Stern am Himmel.",
+      "reversed": "Auch wenn du das Licht gerade nicht siehst, muss es nicht erloschen sein."
+    },
+    "the-moon": {
+      "upright": "Nicht alles im Schatten ist eine Lüge, und nicht jede Angst ist Wahrheit.",
+      "reversed": "Der Nebel kann sich lichten, wenn du bereit bist hinzusehen."
+    },
+    "the-sun": {
+      "upright": "Erlaube dir, im Licht zu stehen, ohne dich dafür zu entschuldigen.",
+      "reversed": "Auch ein heller Tag darf seine Wolken haben."
+    },
+    "judgement": {
+      "upright": "Die Vergangenheit ruft nicht immer, um dich zurückzuholen.",
+      "reversed": "Verwechsle Erkenntnis nicht mit einem Urteil gegen dich selbst."
+    },
+    "the-world": {
+      "upright": "Sieh, wie sich die einzelnen Fäden zu einem Ganzen verbinden.",
+      "reversed": "Vielleicht wartet noch ein letzter Faden darauf, geknüpft zu werden."
+    }
+  },
+  "greetings": [
+    "Setz dich. Manche Antworten warten schon länger auf ihre Fragen.",
+    "Willkommen am Legetisch. Welche Frage hat dich heute zu mir geführt?"
+  ],
+  "draw": [
+    "Wähle in Ruhe. Keine Karte verlangt Eile.",
+    "Die Karten warten. Welcher Faden zieht dich an?"
+  ],
+  "complete": [
+    "Nun liegen die Fäden vor dir. Was du daraus webst, bleibt deine Entscheidung.",
+    "Die Karten zeigen Möglichkeiten, keine Befehle. Dein Weg gehört dir."
+  ]
+}

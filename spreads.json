@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "language": "de",
+  "deck": "major",
+  "allow_reversed": true,
+  "draw_without_replacement": true,
+  "coordinate_system": "relative grid; x right, y down; fractional coordinates allowed",
+  "interpretation_note": "Symbolische RP-Impulse, keine verbindlichen Aussagen über fremde Charaktere, Artefaktkräfte oder zukünftige Ereignisse.",
+  "spreads": [
+    {
+      "id": "daily",
+      "name_de": "Die Tageskarte",
+      "name_en": "Daily Card",
+      "category": "classic",
+      "description": "Ein täglicher RP-Impuls.",
+      "card_count": 1,
+      "difficulty": "easy",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Tagesimpuls",
+          "meaning_key": "present",
+          "question": "Welche Energie begleitet meinen Charakter heute?",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "name_de": "Der Fluss der Zeit",
+      "name_en": "Flow of Time",
+      "category": "classic",
+      "description": "Vergangenheit, Gegenwart und mögliche Zukunft.",
+      "card_count": 3,
+      "difficulty": "easy",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Vergangenheit",
+          "meaning_key": "past",
+          "question": "Was prägt meinen Charakter?",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Gegenwart",
+          "meaning_key": "present",
+          "question": "Wo steht mein Charakter?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 3,
+          "label": "Zukunft",
+          "meaning_key": "future",
+          "question": "Wohin könnte sein Weg führen?",
+          "x": 2,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "souls",
+      "name_de": "Die Verbindung zweier Seelen",
+      "name_en": "Two Souls",
+      "category": "classic",
+      "description": "Beziehungen aus Sicht des fragenden Charakters.",
+      "card_count": 5,
+      "difficulty": "medium",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Eigene Gefühle",
+          "meaning_key": "love",
+          "question": "Welche Gefühle beschäftigen meinen Charakter?",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Andere Seele",
+          "meaning_key": "love",
+          "question": "Wie nimmt mein Charakter die andere Person wahr?",
+          "x": 2,
+          "y": 0
+        },
+        {
+          "number": 3,
+          "label": "Verbindung",
+          "meaning_key": "love",
+          "question": "Was könnte die Verbindung prägen?",
+          "x": 1,
+          "y": 1
+        },
+        {
+          "number": 4,
+          "label": "Hindernis",
+          "meaning_key": "challenge",
+          "question": "Was erschwert die Verbindung?",
+          "x": 0,
+          "y": 2
+        },
+        {
+          "number": 5,
+          "label": "Zukunft",
+          "meaning_key": "future",
+          "question": "Wie könnte sich die Verbindung entwickeln?",
+          "x": 2,
+          "y": 2
+        }
+      ]
+    },
+    {
+      "id": "crossroads",
+      "name_de": "Die Weggabelung",
+      "name_en": "Crossroads",
+      "category": "classic",
+      "description": "Zwei mögliche Wege vergleichen.",
+      "card_count": 5,
+      "difficulty": "medium",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Entscheidung",
+          "meaning_key": "present",
+          "question": "Was prägt die Entscheidung?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Weg A",
+          "meaning_key": "future",
+          "question": "Was könnte Weg A eröffnen?",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "number": 3,
+          "label": "Weg B",
+          "meaning_key": "future",
+          "question": "Was könnte Weg B eröffnen?",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "number": 4,
+          "label": "Hürde A",
+          "meaning_key": "challenge",
+          "question": "Welche Hürde könnte Weg A bergen?",
+          "x": 0,
+          "y": 2
+        },
+        {
+          "number": 5,
+          "label": "Hürde B",
+          "meaning_key": "challenge",
+          "question": "Welche Hürde könnte Weg B bergen?",
+          "x": 2,
+          "y": 2
+        }
+      ]
+    },
+    {
+      "id": "echoes",
+      "name_de": "Die Echos der Vergangenheit",
+      "name_en": "Echoes of the Past",
+      "category": "warehouse13",
+      "description": "Vergangene Erfahrungen reflektieren.",
+      "card_count": 5,
+      "difficulty": "medium",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Die Vergangenheit",
+          "meaning_key": "past",
+          "question": "Welche Erfahrung könnte nachwirken?",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Die innere Wunde",
+          "meaning_key": "challenge",
+          "question": "Welche Verletzlichkeit könnte eine Rolle spielen?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 3,
+          "label": "Der verborgene Schatten",
+          "meaning_key": "warning",
+          "question": "Welches Muster könnte übersehen werden?",
+          "x": 2,
+          "y": 0
+        },
+        {
+          "number": 4,
+          "label": "Der Weg zur Heilung",
+          "meaning_key": "growth",
+          "question": "Was könnte Entwicklung ermöglichen?",
+          "x": 3,
+          "y": 0
+        },
+        {
+          "number": 5,
+          "label": "Die mögliche Befreiung",
+          "meaning_key": "future",
+          "question": "Welche Veränderung könnte entlasten?",
+          "x": 4,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "name_de": "Hinter der Maske",
+      "name_en": "Behind the Mask",
+      "category": "warehouse13",
+      "description": "Fassade und Selbstbild erkunden.",
+      "card_count": 5,
+      "difficulty": "medium",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Das öffentliche Gesicht",
+          "meaning_key": "present",
+          "question": "Wie zeigt sich der Charakter nach außen?",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Das wahre Selbst",
+          "meaning_key": "meaning",
+          "question": "Welches innere Thema könnte ihn prägen?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 3,
+          "label": "Die tiefste Angst",
+          "meaning_key": "challenge",
+          "question": "Welche Angst könnte ihn beschäftigen?",
+          "x": 2,
+          "y": 0
+        },
+        {
+          "number": 4,
+          "label": "Die innere Stärke",
+          "meaning_key": "growth",
+          "question": "Welche Stärke könnte er entfalten?",
+          "x": 3,
+          "y": 0
+        },
+        {
+          "number": 5,
+          "label": "Der Weg zur Selbstfindung",
+          "meaning_key": "advice",
+          "question": "Welcher Impuls könnte ihm helfen?",
+          "x": 4,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "artifact",
+      "name_de": "Das Flüstern des Artefakts",
+      "name_en": "The Artifact’s Whisper",
+      "category": "warehouse13",
+      "description": "Symbolische Verbindung zu einem Artefakt; keine Festlegung seiner Kräfte.",
+      "card_count": 4,
+      "difficulty": "medium",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Die Verbindung",
+          "meaning_key": "meaning",
+          "question": "Welches Thema verbindet Charakter und Artefakt symbolisch?",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Das verborgene Potenzial",
+          "meaning_key": "growth",
+          "question": "Welche Entwicklung könnte die Begegnung anregen?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 3,
+          "label": "Die mögliche Gefahr",
+          "meaning_key": "warning",
+          "question": "Worauf sollte der Charakter achten?",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "number": 4,
+          "label": "Der Ratschlag",
+          "meaning_key": "advice",
+          "question": "Wie könnte er mit der Begegnung umgehen?",
+          "x": 1,
+          "y": 1
+        }
+      ]
+    },
+    {
+      "id": "rebirth",
+      "name_de": "Die Wiedergeburt",
+      "name_en": "Rebirth",
+      "category": "warehouse13",
+      "description": "Verlust, Wandel und Neuanfang.",
+      "card_count": 5,
+      "difficulty": "medium",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Was zurückbleibt",
+          "meaning_key": "past",
+          "question": "Was gehört zur bisherigen Geschichte?",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Was losgelassen werden muss",
+          "meaning_key": "challenge",
+          "question": "Was könnte der Charakter loslassen?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 3,
+          "label": "Die gegenwärtige Wandlung",
+          "meaning_key": "present",
+          "question": "Was verändert sich gerade?",
+          "x": 2,
+          "y": 0
+        },
+        {
+          "number": 4,
+          "label": "Das neue Selbst",
+          "meaning_key": "growth",
+          "question": "Welche Entwicklung könnte entstehen?",
+          "x": 3,
+          "y": 0
+        },
+        {
+          "number": 5,
+          "label": "Der nächste Schritt",
+          "meaning_key": "advice",
+          "question": "Was könnte ein sinnvoller nächster Schritt sein?",
+          "x": 4,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "threads",
+      "name_de": "Die Fäden des Schicksals",
+      "name_en": "Threads of Fate",
+      "category": "warehouse13",
+      "description": "Langfristige Charakterentwicklung.",
+      "card_count": 7,
+      "difficulty": "advanced",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Die Wurzeln",
+          "meaning_key": "past",
+          "question": "Was prägt den bisherigen Weg?",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "number": 2,
+          "label": "Die gegenwärtige Situation",
+          "meaning_key": "present",
+          "question": "Wo steht der Charakter?",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "number": 3,
+          "label": "Die verborgenen Einflüsse",
+          "meaning_key": "meaning",
+          "question": "Welches Thema könnte im Hintergrund wirken?",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "number": 4,
+          "label": "Der innere Konflikt",
+          "meaning_key": "challenge",
+          "question": "Welche Spannung könnte ihn beschäftigen?",
+          "x": 1,
+          "y": 2
+        },
+        {
+          "number": 5,
+          "label": "Die persönliche Entwicklung",
+          "meaning_key": "growth",
+          "question": "Was könnte er lernen?",
+          "x": 0,
+          "y": 3
+        },
+        {
+          "number": 6,
+          "label": "Die mögliche Zukunft",
+          "meaning_key": "future",
+          "question": "Welche Entwicklung wäre denkbar?",
+          "x": 2,
+          "y": 3
+        },
+        {
+          "number": 7,
+          "label": "Die Botschaft des Schicksals",
+          "meaning_key": "advice",
+          "question": "Welcher Impuls begleitet seinen Weg?",
+          "x": 1,
+          "y": 4
+        }
+      ]
+    },
+    {
+      "id": "thirteenth",
+      "name_de": "Der dreizehnte Pfad",
+      "name_en": "The Thirteenth Path",
+      "category": "warehouse13",
+      "description": "Die Signaturlegung von Warehouse 13.",
+      "card_count": 13,
+      "difficulty": "master",
+      "positions": [
+        {
+          "number": 1,
+          "label": "Die Vergangenheit",
+          "meaning_key": "past",
+          "question": "Was wirkt aus der Vergangenheit nach?",
+          "x": 3.0,
+          "y": 0.5
+        },
+        {
+          "number": 2,
+          "label": "Die Gegenwart",
+          "meaning_key": "present",
+          "question": "Wo steht der Charakter?",
+          "x": 4.25,
+          "y": 0.835
+        },
+        {
+          "number": 3,
+          "label": "Die mögliche Zukunft",
+          "meaning_key": "future",
+          "question": "Wohin könnte sein Weg führen?",
+          "x": 5.165,
+          "y": 1.75
+        },
+        {
+          "number": 4,
+          "label": "Das Herz",
+          "meaning_key": "love",
+          "question": "Welche emotionalen Themen beschäftigen ihn?",
+          "x": 5.5,
+          "y": 3.0
+        },
+        {
+          "number": 5,
+          "label": "Der Verstand",
+          "meaning_key": "meaning",
+          "question": "Welches Thema könnte sein Denken prägen?",
+          "x": 5.165,
+          "y": 4.25
+        },
+        {
+          "number": 6,
+          "label": "Die Angst",
+          "meaning_key": "challenge",
+          "question": "Welche Angst könnte ihn hemmen?",
+          "x": 4.25,
+          "y": 5.165
+        },
+        {
+          "number": 7,
+          "label": "Die Stärke",
+          "meaning_key": "growth",
+          "question": "Welche Stärke könnte er entwickeln?",
+          "x": 3.0,
+          "y": 5.5
+        },
+        {
+          "number": 8,
+          "label": "Der Schatten",
+          "meaning_key": "warning",
+          "question": "Welches Muster könnte er übersehen?",
+          "x": 1.75,
+          "y": 5.165
+        },
+        {
+          "number": 9,
+          "label": "Die Verbindungen",
+          "meaning_key": "love",
+          "question": "Was könnte seine Beziehungen prägen?",
+          "x": 0.835,
+          "y": 4.25
+        },
+        {
+          "number": 10,
+          "label": "Die Prüfung",
+          "meaning_key": "challenge",
+          "question": "Welche Herausforderung könnte ihn beschäftigen?",
+          "x": 0.5,
+          "y": 3.0
+        },
+        {
+          "number": 11,
+          "label": "Die Warnung",
+          "meaning_key": "warning",
+          "question": "Worauf sollte er achten?",
+          "x": 0.835,
+          "y": 1.75
+        },
+        {
+          "number": 12,
+          "label": "Die Wandlung",
+          "meaning_key": "growth",
+          "question": "Welche Veränderung könnte ihm helfen?",
+          "x": 1.75,
+          "y": 0.835
+        },
+        {
+          "number": 13,
+          "label": "Die Botschaft des Schicksals",
+          "meaning_key": "advice",
+          "question": "Welcher Impuls begleitet seinen weiteren Weg?",
+          "x": 3,
+          "y": 3
+        }
+      ]
+    }
+  ]
+}
