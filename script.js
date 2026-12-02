@@ -5,5 +5,33 @@ let cardIndex=0;function showCard(i){cardIndex=(i+cards.length)%cards.length;con
 
 function layoutSlots(s){const host=$('slots'),xs=s.positions.map(p=>p.x),ys=s.positions.map(p=>p.y);const minX=Math.min(...xs),minY=Math.min(...ys),w=Math.max(...xs)-minX,h=Math.max(...ys)-minY;host.dataset.layout=s.id;host.style.setProperty('--min-x',minX);host.style.setProperty('--min-y',minY);host.style.setProperty('--cols',w+1);host.style.setProperty('--rows',h+1);}
 
-function showExport(t){const dialog=$('export-dialog'),host=$('export-parts');host.replaceChildren();let parts=[],part='';for(const block of t.split('\n\n')){if(part&&part.length+block.length+2>1850){parts.push(part);part=''}part+=(part?'\n\n':'')+block}if(part)parts.push(part);parts.forEach((value,i)=>{const a=el('textarea');a.readOnly=true;a.value=value;const b=btn(`Teil ${i+1} kopieren`,async()=>{try{await navigator.clipboard.writeText(value);b.textContent=`Teil ${i+1} kopiert ✓`}catch{a.focus();a.select()}});host.append(el('h3',`Teil ${i+1} / ${parts.length}`),a,b)});dialog.showModal()}
+function splitExport(t){
+  const limit=1900, parts=[]; let part='';
+  for(const block of t.split('\n\n')){
+    if(part && part.length+2+block.length>limit){parts.push(part);part='';}
+    let rest=block;
+    while(rest.length>limit){
+      let cut=rest.lastIndexOf(' ',limit);
+      if(cut<1)cut=limit;
+      if(/[\uD800-\uDBFF]/.test(rest[cut-1]))cut--;
+      parts.push(rest.slice(0,cut));rest=rest.slice(cut);
+    }
+    part+=(part?'\n\n':'')+rest;
+  }
+  if(part)parts.push(part);
+  return parts.map((value,i)=>`**🔮 Teil ${i+1}/${parts.length}**\n\n${value}`);
+}
+function showExport(t){
+  const dialog=$('export-dialog'),host=$('export-parts');host.replaceChildren();
+  const parts=splitExport(t);
+  parts.forEach((value,i)=>{
+    const a=el('textarea');a.readOnly=true;a.value=value;
+    const b=btn(`Teil ${i+1} kopieren`,async()=>{
+      try{await navigator.clipboard.writeText(value);b.textContent=`Teil ${i+1} kopiert ✓`}
+      catch{a.focus();a.select();b.textContent='Text markiert – bitte manuell kopieren';}
+    });
+    host.append(el('h3',`Teil ${i+1} / ${parts.length}`),el('p',`${value.length} / 2000 Zeichen`),a,b);
+  });
+  if(!dialog.open)dialog.showModal();
+}
 $('close-export').onclick=()=>$('export-dialog').close();
